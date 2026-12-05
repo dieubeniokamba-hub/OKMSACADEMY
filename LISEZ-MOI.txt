@@ -1,0 +1,27 @@
+OKMS ACADEMY - APPLICATION A METTRE EN LIGNE
+============================================
+
+CE DOSSIER EST PUBLIC : tu peux le mettre en ligne tel quel.
+(Le cours est chiffre : sans cle d'acces, personne ne peut le lire, meme en
+affichant le code de la page.)
+
+1) METTRE EN LIGNE (gratuit)
+   Cloudflare Pages, Vercel ou GitHub Pages : aucun bandeau ajoute sur ton site.
+   Netlify Drop : un bandeau "site temporaire" apparait tant que tu n'as pas
+   cree un compte Netlify gratuit et "reclame" le site (Claim site). Une fois
+   reclame, il disparait. Ce bandeau vient de l'hebergeur, il ne peut pas etre
+   cache depuis le code.
+   Pour utiliser ton propre nom de domaine : ajoute-le dans les reglages de
+   l'hebergeur (Domain settings / Custom domain).
+
+2) CLES D'ACCES
+   100 cles sont deja pretes (60 Manuel, 40 Manuel + Suivi). Elles sont dans le
+   fichier PRIVE GENERATEUR-CLES-PRIVE.html (livre a part, ne jamais le mettre en ligne).
+   Quand un client paie par MTN MoMo : ouvre ce fichier, touche "Copier le message"
+   sur une cle libre, colle-le dans WhatsApp au client. C'est tout.
+   Pour de nouvelles cles : bouton "Creer" dans le fichier prive, puis remplace
+   cles.json en ligne par le nouveau fichier telecharge.
+
+3) INSTALLER SUR LE TELEPHONE
+   Android (Chrome) : bouton "Installer l'app" ou menu ⋮ > Installer l'application.
+   iPhone (Safari)  : Partager > "Sur l'ecran d'accueil" > Ajouter.
