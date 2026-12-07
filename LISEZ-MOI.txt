@@ -25,3 +25,9 @@ affichant le code de la page.)
 3) INSTALLER SUR LE TELEPHONE
    Android (Chrome) : bouton "Installer l'app" ou menu ⋮ > Installer l'application.
    iPhone (Safari)  : Partager > "Sur l'ecran d'accueil" > Ajouter.
+
+=== VIDÉOS YOUTUBE ET QUIZ ===
+- Chaque chapitre (sauf 11 et 12, quiz seul) a une vidéo YouTube et un mini-quiz.
+- Pour changer une vidéo : ouvrez videos.json, remplacez l'identifiant YouTube (les 11 caractères après v=) et le titre. Aucune reconstruction nécessaire.
+- Si une vidéo ne se lit pas (intégration désactivée par son auteur), remplacez-la par une autre. Un lien "Ouvrir sur YouTube" reste disponible.
+- Le logo est maintenant intégré dans index.html : il ne dépend plus de fichiers séparés.
