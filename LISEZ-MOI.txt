@@ -31,3 +31,9 @@ affichant le code de la page.)
 - Pour changer une vidéo : ouvrez videos.json, remplacez l'identifiant YouTube (les 11 caractères après v=) et le titre. Aucune reconstruction nécessaire.
 - Si une vidéo ne se lit pas (intégration désactivée par son auteur), remplacez-la par une autre. Un lien "Ouvrir sur YouTube" reste disponible.
 - Le logo est maintenant intégré dans index.html : il ne dépend plus de fichiers séparés.
+
+=== CERTIFICAT ET ANIMATION D'ENTRÉE ===
+- Quand les 12 chapitres sont validés, un certificat à son nom se débloque en bas du cours (et dans le menu profil, « Mon certificat »). Il peut le télécharger en image PNG ou le partager.
+- Le certificat porte un numéro unique (OKMS-année-code), la date, les XP et la réussite aux quiz.
+- Réinitialiser la progression supprime aussi le certificat.
+- À chaque ouverture : logo, transition lente, profil + « Bienvenue », puis la formation. Un bouton « Passer » permet de couper l'animation.
