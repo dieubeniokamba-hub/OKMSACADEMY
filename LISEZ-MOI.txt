@@ -54,3 +54,6 @@ affichant le code de la page.)
 
 === ICÔNE ET INSTALLATION ===
 - L'icône d'installation porte l'emblème OKMS (toque et lecture). Pour qu'Android l'utilise, mets en ligne TOUT le dossier (index.html, manifest.webmanifest, sw.js, dossier icons...), pas seulement index.html. Sur iPhone, l'icône est intégrée à index.html.
+
+=== THÈME ORANGE ===
+- Tous les écrans d'accueil (intro, essai gratuit, formules, clé d'accès, profil) sont 100 % orange. Le logo y apparaît en blanc, sans fond.
