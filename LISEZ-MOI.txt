@@ -37,3 +37,20 @@ affichant le code de la page.)
 - Le certificat porte un numéro unique (OKMS-année-code), la date, les XP et la réussite aux quiz.
 - Réinitialiser la progression supprime aussi le certificat.
 - À chaque ouverture : logo, transition lente, profil + « Bienvenue », puis la formation. Un bouton « Passer » permet de couper l'animation.
+
+=== ESSAI GRATUIT DE 3 JOURS ===
+- Sur l'écran d'accueil, le bouton « Commencer mon essai gratuit » donne 3 jours d'accès à la présentation et au Module 1 (3 chapitres, vidéos et quiz).
+- Les Modules 2 et 3 apparaissent verrouillés, avec un bouton « Débloquer l'accès complet ». Une pastille en haut affiche le temps restant.
+- À la fin des 3 jours, l'application demande de choisir une formule (Manuel ou Manuel + Suivi) puis de demander la clé sur WhatsApp. La progression est conservée.
+- Quand l'apprenant entre sa clé, il passe en accès complet au même endroit où il s'était arrêté.
+- Limite à connaître : le compteur est enregistré sur l'appareil. Quelqu'un qui efface les données de l'application peut recommencer un essai.
+
+=== ÉCRAN D'ENTRÉE ===
+- Écran orange, le logo s'ouvre puis se referme, puis le profil et « Bienvenue ». Le bouton « Reprendre mon cours » ramène exactement au dernier chapitre lu ; sans sauvegarde, c'est « Entrer dans le cours » (présentation).
+- L'application affiche un rappel si l'apprenant n'est pas revenu depuis 2 jours ou plus.
+
+=== RAPPELS PAR E-MAIL ===
+- Voir le guide GUIDE-RAPPELS-EMAIL.txt dans le dossier privé. Tant que l'adresse du script n'est pas collée dans config.json, le champ e-mail n'apparaît pas.
+
+=== ICÔNE ET INSTALLATION ===
+- L'icône d'installation porte l'emblème OKMS (toque et lecture). Pour qu'Android l'utilise, mets en ligne TOUT le dossier (index.html, manifest.webmanifest, sw.js, dossier icons...), pas seulement index.html. Sur iPhone, l'icône est intégrée à index.html.

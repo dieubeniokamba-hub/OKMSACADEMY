@@ -1,5 +1,5 @@
 /* OKMS Academy — fonctionnement hors connexion */
-const VERSION='okms-academy-v3';
+const VERSION='okms-academy-v4';
 const CORE=['./','index.html','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png','icons/icon-maskable-512.png','icons/apple-touch-icon.png','icons/favicon-64.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(VERSION).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==VERSION).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
@@ -8,7 +8,7 @@ self.addEventListener('fetch',e=>{
   if(req.method!=='GET')return;
   const url=new URL(req.url);
   if(url.origin!==location.origin)return;
-  if(url.pathname.endsWith('/cles.json')||url.pathname.endsWith('/videos.json'))return; /* toujours en ligne : nouvelles clés visibles tout de suite */
+  if(url.pathname.endsWith('/cles.json')||url.pathname.endsWith('/videos.json')||url.pathname.endsWith('/config.json'))return; /* toujours en ligne : nouvelles clés visibles tout de suite */
   if(req.mode==='navigate'){
     /* page : réseau d'abord (contenu à jour), cache si hors connexion ou connexion lente */
     e.respondWith(
