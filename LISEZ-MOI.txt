@@ -57,3 +57,7 @@ affichant le code de la page.)
 
 === THÈME ORANGE ===
 - Tous les écrans d'accueil (intro, essai gratuit, formules, clé d'accès, profil) sont 100 % orange. Le logo y apparaît en blanc, sans fond.
+
+=== LOGO ET INTRO ===
+- En-tête : seul l'emblème (le O avec le chapeau) est affiché.
+- Intro : « OKMS » apparaît, puis « ACADEMY » s'écrit lettre par lettre en dessous, sans traits ni décorations, puis le profil et le bouton pour entrer dans le cours.
